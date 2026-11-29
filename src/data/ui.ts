@@ -13,6 +13,7 @@ export const ui = {
     'nav.about': 'About',
     'nav.blog': 'Blog',
     'nav.translations': 'Translations',
+    
 
     'index.title': `Welcome to Fivda's Erithacus View`,
     'index.desc1': `Hello! I'm Robin, also known as Fivda or DJ ROUGE-GORGE! This is my own personal website, which I hope will serve all kinds of purposes. Notably, writing personal blogposts, showcasing my portfolio, what I've worked / I'm working on, information about business inquiries, and publishing all kinds of works like translation patches. You can learn more about me `,
