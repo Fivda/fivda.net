@@ -13,7 +13,7 @@ export const ui = {
     'nav.about': 'About',
     'nav.blog': 'Blog',
     'nav.translations': 'Translations',
-    
+    'nav.credits': "Credits",
 
     'index.title': `Welcome to Fivda's Erithacus View`,
     'index.desc1': `Hello! I'm Robin, also known as Fivda or DJ ROUGE-GORGE! This is my own personal website, which I hope will serve all kinds of purposes. Notably, writing personal blogposts, showcasing my portfolio, what I've worked / I'm working on, information about business inquiries, and publishing all kinds of works like translation patches. You can learn more about me `,
@@ -30,6 +30,7 @@ export const ui = {
     'nav.home': 'Accueil',
     'nav.about': 'À propos',
     'nav.translations': 'Traductions',
+    'nav.credits': "Crédits",
 
     'index.title': `Bienvenue sur Erithacus View, de Fivda!`,
     'index.desc1': `Bonjour ! Je suis Robin, aussi connue sous le nom de Fivda ou DJ ROUGE-GORGE ! Vous êtes sur mon site personnel, qui j'espère sera utile pour tout un tas de choses. Notemment, écrire des blogposts, montrer mon portfolio, ce sur quoi je travaille / j'ai travaillé, afficher des informations sur mes services, et publier mes patches de traductions. Vous pouvez en apprendre plus sur moi `,
