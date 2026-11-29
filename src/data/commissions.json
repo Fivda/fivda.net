@@ -6,7 +6,8 @@
 	"paragraph2": {
 		"title": "Track Creation",
 		"body1": "Depending on the format, terms, conditions, and scope of your request, I am available for trackmaking commissions. For now, my rates are somewhat flexible, as I am still a producer in training. However, do note that I am quite busy, and cannot promise completion of any requested tracks, even after we’ve settled on a price beforehand and accepted your request. Due to this, I will request for payment/monetary compensation only after the track’s completion",
-		"body2": "All the way through, whether for paid work, free work, commercial or doujin, I want for both of us to settle on something appropriate for both the requesting party and myself. I am absolutely open for any kind of negotiation.",
+		"body2": "We ask of anyone requesting me work to inform me of the following:",
+		"body3": "All the way through, whether for paid work, free work, commercial or doujin, I want for both of us to settle on something appropriate for both the requesting party and myself. I am absolutely open for any kind of negotiation.",
 		"subtitles": {
 			"1": "Commercial Commissions",
 			"2": "Doujin/Indie Commissions",
@@ -37,7 +38,7 @@
 	},
 	"paragraph3": {
 		"title": "Album Supervision / Consulting",
-		"body": "The logistics, the back and forth between artists, external soundtrack releases can be a daunting task for creatives and developers. If you are a game developer, I would love to offer my services as an organizer of music albums of your project to help you focus on your creation, without dealing with the grunt work of organizing the in-game music and soundtrack release. This is where I can come in, and help your project at the level of quality and attention that your creation truly deserves. Those could be the original soundtracks of your game, a surprising arrange/remix album with interesting takes of your already existing soundtrack… Or both!",
+		"body1": "The logistics, the back and forth between artists, external soundtrack releases can be a daunting task for creatives and developers. If you are a game developer, I would love to offer my services as an organizer of music albums of your project to help you focus on your creation, without dealing with the grunt work of organizing the in-game music and soundtrack release. This is where I can come in, and help your project at the level of quality and attention that your creation truly deserves. Those could be the original soundtracks of your game, a surprising arrange/remix album with interesting takes of your already existing soundtrack… Or both!",
 		"body2": "To keep it fair, my commission price will depend on your scope, your personal budget & situation, time, and many other factors. Let’s negotiate so we can find a good middle ground! Please find the details of the two types of services I can provide here:",
 		"body3": "-This is a service aimed at games, but it is not limited to it. It could be an animation project, image albums for literature/comics, or anything which concerns visual arts, or even just shaping the original album of your dreams!",
 		"body4": "- Any eventual physical version will be independent and need additional fees and creation time.",
@@ -86,8 +87,9 @@
 			"9": "Environment / involved artists might crucially help settling for a booking."
 		}
 	},
-
 	"paragraph5": {
-		"title": "Contact"
+		"title": "Contact",
+		"body": "For all kinds of requests, please contact me at erithacus○view☆proton○me",
+		"other": " ○ = dot, ☆ = @"
 	}
 }
