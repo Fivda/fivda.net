@@ -1,10 +1,66 @@
 ---
 import Layout from '@/layouts/Layout.astro';
 
+import credits from "@/data/credits.json"
+
+const { cat1, cat2, cat3 } = credits
+
+import {Section, SectionContent, SectionProse } from '@/components/ui/section';
+
+
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-
+	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col p-4 px-24">
+		<SectionContent>
+			<SectionProse>
+				<h1>{cat1.title}</h1>
+				<ul class="list-none!">
+					{Object.values(cat1.entries).map((entry, index) => {
+						return (
+							<li key={index} class="mt-4">
+								<span class="mr-4 font-bold text-lg">{entry.date}</span>
+								{entry.link ? <span class="mr-4"><a class="text-blue-300! text-lg" href={entry.link}>{entry.name}</a></span> : <span class="mr-4 text-lg">{entry.name}</span>}
+								<span class="italic">{entry.role}</span>
+							</li>
+						);
+					})}
+				</ul>
+			</SectionProse>
+		</SectionContent>
+		<SectionContent>
+			<SectionProse>
+				<h1>{cat2.title}</h1>
+				<ul class="list-none!">
+					{Object.values(cat2.entries).map((entry, index) => {
+						return (
+							<li key={index} class="mt-4">
+								<span class="mr-4 font-bold text-lg">{entry.date}</span>
+								{entry.link ? <span class="mr-4"><a class="text-blue-300! text-lg" href={entry.link}>{entry.name}</a></span> : <span class="mr-4 text-lg">{entry.name}</span>}
+								<span class="italic">{entry.role}</span>
+							</li>
+						);
+					})}
+				</ul>
+			</SectionProse>
+		</SectionContent>
+		<SectionContent>
+			<SectionProse>
+				<h1>{cat3.title}</h1>
+				<ul class="list-none!">
+					{Object.values(cat3.entries).map((entry, index) => {
+						return (
+							<li key={index} class="mt-4">
+								<span class="mr-4 font-bold text-lg">{entry.date}</span>
+								{entry.link ? <span class="mr-4"><a class="text-blue-300! text-lg" href={entry.link}>{entry.name}</a></span> : <span class="mr-4 text-lg">{entry.name}</span>}
+								<span class="italic">{entry.role}</span>
+							</li>
+						);
+					})}
+				</ul>
+			</SectionProse>
+		</SectionContent>
+	</Section>
 </Layout>

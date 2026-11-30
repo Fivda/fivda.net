@@ -1,0 +1,52 @@
+{
+	"cat1": {
+		"title": "Games",
+		"entries": {
+			"entry1": {
+			"date": "14/02/2001",
+			"name": "mario.",
+			"role": "googoogaga",
+			"link": "https://google.com"
+			},
+			"entry2": {
+				"date": "14/02/2001",
+				"name": "mario. 2!",
+				"role": "googoo"
+			}
+		}
+	},
+	"cat2": {
+		"title": "Albums",
+		"entries": {
+			"entry1": {
+			"date": "14/02/2001",
+			"name": "mario.",
+			"role": "googoogaga",
+			"link": "https://google.com"
+			},
+			"entry2": {
+				"date": "14/02/2001",
+				"name": "mario. 2!",
+				"role": "googoo",
+				"link": "https://google.com"
+			}
+		}
+	},
+	"cat3": {
+		"title": "Publications (Books, Comics...",
+		"entries": {
+			"entry1": {
+			"date": "14/02/2001",
+			"name": "mario.",
+			"role": "googoogaga",
+			"link": "https://google.com"
+			},
+			"entry2": {
+				"date": "14/02/2001",
+				"name": "mario. 2!",
+				"role": "googoo",
+				"link": "https://google.com"
+			}
+		}
+	}
+}
