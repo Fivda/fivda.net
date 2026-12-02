@@ -24,7 +24,13 @@ export const ui = {
     'index.progress': 'The website is in progress, and more pages will be added in the future.',
 
     'blog.title': 'Latest blog posts',
-    'blog.empty': 'Nothing to see here.'
+    'blog.empty': 'Nothing to see here.',
+
+    'credits.intro': "If you are interested in knowing my works on various albums/games/etc across the years, please refer to this page.",
+    'credits.lastUpdate': "Last updated: ",
+    'credits.cat1': "Music",
+    'credits.cat2': "Albums Staff Work",
+    'credits.cat3': 'Games'
   },
   fr: {
     'nav.home': 'Accueil',
@@ -42,5 +48,11 @@ export const ui = {
     
     'blog.title': 'Derniers Blogposts',
     'blog.empty': 'Rien à voir ici.',
+
+    'credits.intro': "Si vous souhaitez connaître mes travaux sur divers jeux/albums/etc, référez-vous à cette page.",
+    'credits.lastUpdate': "Dernière mise à jour : ",
+    'credits.cat1': "Musique",
+    'credits.cat2': "Albums Staff Work",
+    'credits.cat3': 'Jeux'
   },
 } as const;

@@ -1,0 +1,70 @@
+
+---
+interface Props {
+  url: string;
+  height?: number;
+  color?: string;
+  autoplay?: boolean;
+  visual?: boolean;
+  showArtwork?: boolean;
+  showComments?: boolean;
+  showUser?: boolean;
+  showReposts?: boolean;
+  class?: string;
+}
+
+const {
+  url,
+  height = 166,
+  color = "#ff5500",
+  autoplay = false,
+  visual = false,
+  showArtwork = true,
+  showComments = true,
+  showUser = true,
+  showReposts = false,
+  class: className = "",
+} = Astro.props;
+
+const params = new URLSearchParams({
+  url,
+  color,
+  auto_play: String(autoplay),
+  hide_related: "true",
+  show_comments: String(showComments),
+  show_user: String(showUser),
+  show_reposts: String(showReposts),
+  show_teaser: "true",
+  visual: String(visual),
+  show_artwork: String(showArtwork),
+});
+
+const embedUrl = `https://w.soundcloud.com/player/?${params.toString()}`;
+---
+
+<div class:list={["soundcloud-embed", className]}>
+  <iframe
+    title="Lecteur SoundCloud"
+    src={embedUrl}
+    width="100%"
+    height={height}
+    allow="autoplay"
+    loading="lazy"
+    frameborder="0"
+    allowfullscreen
+  />
+</div>
+
+<style>
+  .soundcloud-embed {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  .soundcloud-embed iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+  }
+</style>
