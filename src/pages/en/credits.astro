@@ -2,7 +2,6 @@
 import Layout from '@/layouts/Layout.astro';
 
 import ImageAstroComponent from '@/components/ui/image/image.astro';
-import { lazy } from 'react';
 
 
 import credits from "@/data/credits.json"
@@ -45,7 +44,7 @@ import Soundcloud from '@/components/Soundcloud.astro'
 									<span class="font-bold underline text-lg">{entry.date}</span>
 									<div class="flex flex-row">
 										<div>
-											<ImageAstroComponent loading={lazy} inferSize={true} src={entry.image} height={128} width={128} class="p-4 pl-0"/>
+											<ImageAstroComponent inferSize={true} src={entry.image} height={128} width={128} class="p-4 pl-0"/>
 										</div>
 										<div class="flex flex-col">
 											<span class="font-bold underline"><a class="text-lg" href={entry.link}>{entry.name}</a></span>
@@ -70,7 +69,7 @@ import Soundcloud from '@/components/Soundcloud.astro'
 								<span class="font-bold underline text-lg">{entry.date}</span>
 								<div class="flex flex-row">
 									<div>
-										<ImageAstroComponent loading={lazy} inferSize={true} src={entry.image} height={128} width={128} class="p-4 pl-0"/>
+										<ImageAstroComponent inferSize={true} src={entry.image} height={128} width={128} class="p-4 pl-0"/>
 									</div>
 									<div class="flex flex-col">
 										<span>{entry.flavourText} <a href={entry.link}><span class="underline font-bold">{entry.name}</span></a> by <a href={entry.link2}><span class="font-bold underline">{entry.circle}</span></a></span>
@@ -92,7 +91,7 @@ import Soundcloud from '@/components/Soundcloud.astro'
 							<span class="font-bold underline text-lg">{cat3.entries.entry1.date}</span>
 							<div class="flex flex-row">
 								<div>
-									<ImageAstroComponent loading={lazy} inferSize={true} src={cat3.entries.entry1.image} class="w-full h-full" class="p-4 pl-0"/>
+									<ImageAstroComponent inferSize={true} src={cat3.entries.entry1.image} class="w-full h-full" class="p-4 pl-0"/>
 								</div>
 								<div class="flex flex-col">
 									<span>{cat3.entries.entry1.flavourText} <a href={cat3.entries.entry1.link}><span class="underline font-bold">{cat3.entries.entry1.name}</span></a> by <a href={cat3.entries.entry1.link2}><span class="font-bold underline">{cat3.entries.entry1.circle}</span></a></span>
@@ -104,7 +103,7 @@ import Soundcloud from '@/components/Soundcloud.astro'
 							<span class="font-bold underline text-lg">{cat3.entries.entry2.date}</span>
 							<div class="flex flex-row">
 								<div>
-									<ImageAstroComponent loading={lazy} inferSize={true} src={cat3.entries.entry2.image} height={128} class="p-4 pl-0"/>
+									<ImageAstroComponent inferSize={true} src={cat3.entries.entry2.image} height={128} class="p-4 pl-0"/>
 								</div>
 								<div class="flex flex-col">
 									<span>{cat3.entries.entry2.flavourText} <a href={cat3.entries.entry2.link}><span class="underline font-bold">{cat3.entries.entry2.name}</span></a> by <a href={cat3.entries.entry2.link2}><span class="font-bold underline">Krankees</span></a> & <a href={cat3.entries.entry2.link3}><span class="font-bold underline">NobiMana</span></a></span>
@@ -116,7 +115,7 @@ import Soundcloud from '@/components/Soundcloud.astro'
 							<span class="font-bold underline text-lg">{cat3.entries.entry3.date}</span>
 							<div class="flex flex-row">
 								<div>
-									<ImageAstroComponent loading={lazy} inferSize={true} src={cat3.entries.entry3.image} height={128} class="p-4 pl-0"/>
+									<ImageAstroComponent inferSize={true} src={cat3.entries.entry3.image} height={128} class="p-4 pl-0"/>
 								</div>
 								<div class="flex flex-col">
 									<span>{cat3.entries.entry3.flavourText} <a href={cat3.entries.entry3.link}><span class="underline font-bold">{cat3.entries.entry3.name}</span></a> by <a href={cat3.entries.entry3.link2}><span class="font-bold underline">{cat3.entries.entry3.circle}</span></a></span>

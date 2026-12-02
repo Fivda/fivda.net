@@ -2,25 +2,48 @@
 import Layout from '@/layouts/Layout.astro';
 import ImageAstroComponent from '@/components/ui/image/image.astro';
 
-import lisa from "@/images/Lisa.jpg"
+import lisa from "@/images/Lisa.png"
+import lisaJoy from '@/images/lisaJoy.png'
 import NITW from "@/images/NITW.jpg"
 
 import { Section, SectionProse, SectionActions, SectionContent } from '@/components/ui/section';
 
 const nitwlink = '/' + Astro.currentLocale + '/translations/nitw'
 const lisalink = '/' + Astro.currentLocale + '/translations/lisa'
+const lisaJoylink = '/' + Astro.currentLocale + '/translations/lisajoyful'
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-row items-center justify-center p-4 px-24">
-			<a href={lisalink} fit='contain' class="border-2 border-black flex-1 w-1/4 md:max-w-3/4 m-auto" >
-				<ImageAstroComponent src={lisa} alt="Lisa game cover"/>
-			</a>
-			<a href={nitwlink} fit='contain' class="border-2 border-black flex-1 w-1/4 md:max-w-3/4 m-auto" >
-				<ImageAstroComponent src={NITW} alt="Night in the Woods game cover"/>
-			</a>
+	<Section style={"background-color: #A27F50"} class="flex flex-col items-center justify-center">
+			<h1 class="text-lg">Disclaimer: All of those fantranslations are in FRENCH. Therefore, all pages are written exclusively in french.</h1>
+			<div class="flex flex-col md:flex-row items-center justify-center gap-4">
+				<div class="flex flex-col items-center justify-center">
+					<p>LISA: The Painful (2014)</p>
+					<p>Fantraduction Française</p>
+					<p>Sortie : 17 août 2017</p>
+				<a href={lisalink} fit='contain' class="border-2 my-2 hover:brightness-75 duration-300 ease-in-out border-black m-auto" >
+					<ImageAstroComponent src={lisa} alt="Lisa cover"/>
+				</a>
+				</div>
+				<div class="flex flex-col items-center justify-center">
+					<p>LISA: The Joyful (2015)</p>
+					<p>Fantraduction Française</p>
+					<p>Sortie : 28 août 2017</p>
+				<a href={lisaJoylink} fit='contain' class="border-2 my-2 hover:brightness-75 duration-300 ease-in-out border-black m-auto" >
+					<ImageAstroComponent src={lisaJoy} alt="Lisa The Joyful cover"/>
+				</a>
+				</div>
+				<div class="flex flex-col items-center justify-center">
+					<p>Night in the Woods (2017)</p>
+					<p>Fantraduction Française</p>
+					<p>Sortie Anticipée: Avant Printemps 2027</p>
+				<a fit='contain' class="border-2 brightness-25 my-2 border-black m-auto" >
+					<ImageAstroComponent src={NITW} alt="Night in the Woods cover"/>
+				</a>
+				</div>
+			</div>
 	</Section>
 </Layout>
