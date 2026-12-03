@@ -48,93 +48,68 @@ function useTranslations() {
 		<SectionContent class="text-justify">
 			<SectionProse>
 				<ul class="list-none!">
-				{Array.from({length: 5}, (_, i) => i + 1).map(i => (
-					<li key={i}>{translations.description[i]}</li>
-				))}
-			</ul>
+					{Array.from({length: 5}, (_, i) => i + 1).map(i => (
+						<li key={i}>{translations.description[i]}</li>
+					))}
+				</ul>
 			</SectionProse>
 			<YouTube id="https://www.youtube.com/watch?v=1M9I34DQ2yM"/>
 		</SectionContent>
 	</Section>
 	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col items-center justify-center p-4 px-24">
-		<a href="http://store.steampowered.com/app/335670/LISA/?l=french">
-			<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={steamBtn} />
-		</a>
-		<Accordion className="max-w-lg rounded-lg border gap-8">
-			<AccordionItem value="item-1" className="border-b px-4 last:border-b-0">
-				<AccordionTrigger class="text-2xl">Téléchargement et guide d'installation (Lisa: The Painful)</AccordionTrigger>
-				<AccordionContent>
-					<div class="flex justify-center items-center flex-col w-full h-auto gap-2">
-						<a href="/downloads/Painful.zip" download="Lisa The Painful 1.4.zip">
-							<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={lisaPainBtn} />
-						</a>
-						<h2 class="text-xl">Pour PC :</h2>
-						<ol class="list-decimal list-inside text-lg gap-2">
-							<li>Tout d’abord, ils vous faut acheter le jeu sur steam et le télécharger si ce n’est pas déjà fait, car c’est absolument nécessaire. N’hésitez pas à acheter l’édition complète du jeu qui contient Joyful, une extension très importante.</li>
-							<li>Téléchargez le patch.</li>
-							<li>Accédez au dossier de votre jeu LISA via Steam. Pour cela, faites clic droit sur le jeu puis allez dans « Propriétés », puis « Parcourir les fichiers locaux » dans le troisième onglet.
-								<ImageAstroComponent class="w-1/4" src={install1} />
-								<ImageAstroComponent class="w-1/4" src={install2} />
-							</li>
-							<li>Ouvrez ou décompressez « Lisa The Painful FR 1.4.zip » quelque part, puis déplacez « Game.rgss3a » de « Lisa The Painful FR 1.4.zip » dans le dossier Steam du jeu pour remplacer l’ancien avec la version traduite.</li>
-							<li>Et c’est tout ! Vous devriez pouvoir lancer le jeu via Steam normalement. Si malgré tout vous avez un problème, contactez nous. N’hésitez pas à partager vos aventures avec le hashtag #lisarpgfr sur twitter ! Si vous souhaitez corriger des erreurs et des fautes, n’hésitez pas à rejoindre le <span class="underline"><a href="https://discord.gg/AjhfScK">discord</a></span> !</li>
-							<h2 class="text-xl mt-4">Pour MAC :</h2>
-						</ol>
-						<p class="text-lg gap-2">Faites la même chose qu’au dessus, mais pour accéder au vrai contenu du jeu, faites clic droit sur l’application LISA, et affichez le contenu du paquet pour avoir accès à game.rgss3a.
-							<ImageAstroComponent class="w-1/4" src={install3} />
-							<ImageAstroComponent class="w-1/4" src={install4} />
-						</p>
-						<p class="text-lg">Au niveau des contrôles, voici quelques recommandations :</p>
-						<ol class="list-disc list-inside text-lg gap-2">
-							<li>Si certains combos liés au clavier ne fonctionnent pas, essayez de passer votre clavier en QWERTY via le raccourci Alt+Shift .</li>
-							<li>Préférez le clavier à la manette. C’est plus confortable et adapté sur un clavier qu’une manette, mais vous pouvez la configurer en appuyer sur F1 dans les options.</li>
-							<li>Je vous recommande de jouer en fenêtre native 2x si vous le pouvez, ou en 1x. Le plein écran déforme un peu les graphismes pour s’adapter à l’écran, et c’est un peu moins esthétique qu’en apparence native. Accessible via les options en F1.</li>
-							<li>Amusez-vous bien !</li>
-						</ol>
-					</div>
-				</AccordionContent>
-			</AccordionItem>
-			<AccordionItem value="item-2" className="border-b px-4 last:border-b-0">
-				<AccordionTrigger class="text-2xl">Téléchargement et guide d'installation (Lisa: The Joyful)</AccordionTrigger>
-				<AccordionContent>
-					<div class="flex justify-center items-center flex-col w-full h-auto">
-						<a href="/downloads/Joyful.zip" download="Lisa The Joyful 1.4.zip">
-							<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={lisaJoyBtn} />
-						</a>
-						<h2 class="text-xl">Pour PC :</h2>
-						<ol class="list-decimal list-inside text-lg gap-2">
-							<li>Accédez au dossier de votre jeu LISA via Steam. Pour cela, faites clic droit sur le jeu puis allez dans « Propriétés », puis « Parcourir les fichiers locaux » dans le troisième onglet.
-								<ImageAstroComponent class="w-1/4" src={install1} />
-								<ImageAstroComponent class="w-1/4" src={install2} />
-							</li>
-							<li>Ouvrez ou décompressez « Lisa the Joyful 1.4.zip » quelque part, puis déplacez « Game.rgss3a » du « Lisa The Joyful FR 1.4.zip » dans le dossier JOYFUL du dossier Steam du jeu pour remplacer l’ancien avec la version traduite. <span class="text-red-600!">(Faites bien attention à bien remplacer le game.rgss3a du dossier Joyful et non du dossier d’origine du jeu, comme en dessous !)</span><ImageAstroComponent class="w-1/4" src={install5} /></li>
-							<li>Et c’est tout ! Vous devriez pouvoir lancer le jeu via Steam normalement. Si malgré tout vous avez un problème, contactez nous. N’hésitez pas à partager vos aventures avec le hashtag #lisarpgfr sur twitter ! Si vous souhaitez corriger des erreurs et des fautes, n’hésitez pas à rejoindre le <span class="underline"><a href="https://discord.gg/AjhfScK">discord</a></span> !</li>
-							<h2 class="text-xl mt-4">Pour MAC :</h2>
-							<p class="text-lg gap-2">Faites la même chose qu’au dessus, mais pour accéder au vrai contenu du jeu, faites clic droit sur l’application LISAtheJoyful, et affichez le contenu du paquet pour avoir accès à game.rgss3a.
-							<ImageAstroComponent class="w-1/4" src={install6} />
-							</p>
-							<p class="text-lg gap-2">Ne vous fiez pas à l’image, faites clic droit sur Joyful et non le jeu de base
-								<ImageAstroComponent class="w-1/4" src={install7} />
-							</p>
-						</ol>
-						
-						<p class="text-lg mt-4">Au niveau des contrôles, voici quelques recommandations :</p>
-						<ol class="list-disc list-inside text-lg gap-2">
-							<li>Si certains combos liés au clavier ne fonctionnent pas, essayez de passer votre clavier en QWERTY via le raccourci Alt+Shift .</li>
-							<li>Préférez le clavier à la manette. C’est plus confortable et adapté sur un clavier qu’une manette, mais vous pouvez la configurer en appuyer sur F1 dans les options.</li>
-							<li>Je vous recommande de jouer en fenêtre native 2x si vous le pouvez, ou en 1x. Le plein écran déforme un peu les graphismes pour s’adapter à l’écran, et c’est un peu moins esthétique qu’en apparence native. Accessible via les options en F1.</li>
-							<li>Amusez-vous bien !</li>
-						</ol>
-					</div>
-				</AccordionContent>
-			</AccordionItem>
-		</Accordion>
+		<SectionContent>
+			<SectionProse>
+				<a href="http://store.steampowered.com/app/335670/LISA/?l=french">
+					<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={steamBtn} />
+				</a>
+				<Accordion className="max-w-lg rounded-lg border gap-8">
+					<AccordionItem value="item-2" className="border-b px-4 last:border-b-0">
+						<AccordionTrigger class="text-2xl">Téléchargement et guide d'installation (Lisa: The Joyful)</AccordionTrigger>
+						<AccordionContent>
+							<div class="flex justify-center items-center flex-col w-full h-auto">
+								<a href="/downloads/Joyful.zip" download="Lisa The Joyful 1.4.zip">
+									<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={lisaJoyBtn} />
+								</a>
+								<h2 class="text-xl">Pour PC :</h2>
+								<ol class="list-decimal list-inside text-lg gap-2">
+									<li>Accédez au dossier de votre jeu LISA via Steam. Pour cela, faites clic droit sur le jeu puis allez dans « Propriétés », puis « Parcourir les fichiers locaux » dans le troisième onglet.
+										<ImageAstroComponent class="w-2/4" width={1000} height={1000} src={install1} />
+										<ImageAstroComponent class="w-2/4" width={1000} height={1000} src={install2} />
+									</li>
+									<li>Ouvrez ou décompressez « Lisa the Joyful 1.4.zip » quelque part, puis déplacez « Game.rgss3a » du « Lisa The Joyful FR 1.4.zip » dans le dossier JOYFUL du dossier Steam du jeu pour remplacer l’ancien avec la version traduite. <span class="text-red-600!">(Faites bien attention à bien remplacer le game.rgss3a du dossier Joyful et non du dossier d’origine du jeu, comme en dessous !)</span><ImageAstroComponent class="w-1/4" src={install5} /></li>
+									<li>Et c’est tout ! Vous devriez pouvoir lancer le jeu via Steam normalement. Si malgré tout vous avez un problème, contactez nous. N’hésitez pas à partager vos aventures avec le hashtag #lisarpgfr sur twitter ! Si vous souhaitez corriger des erreurs et des fautes, n’hésitez pas à rejoindre le <span class="underline"><a href="https://discord.gg/AjhfScK">discord</a></span> !</li>
+									<h2 class="text-xl mt-4">Pour MAC :</h2>
+									<p class="text-lg gap-2">Faites la même chose qu’au dessus, mais pour accéder au vrai contenu du jeu, faites clic droit sur l’application LISAtheJoyful, et affichez le contenu du paquet pour avoir accès à game.rgss3a.
+									<ImageAstroComponent class="w-2/4" width={1000} height={1000} src={install6} />
+									</p>
+									<p class="text-lg gap-2">Ne vous fiez pas à l’image, faites clic droit sur Joyful et non le jeu de base
+										<ImageAstroComponent class="w-2/4" width={1000} height={1000} src={install7} />
+									</p>
+								</ol>
+								
+								<p class="text-lg mt-4">Au niveau des contrôles, voici quelques recommandations :</p>
+								<ol class="list-disc list-inside text-lg gap-2">
+									<li>Si certains combos liés au clavier ne fonctionnent pas, essayez de passer votre clavier en QWERTY via le raccourci Alt+Shift .</li>
+									<li>Préférez le clavier à la manette. C’est plus confortable et adapté sur un clavier qu’une manette, mais vous pouvez la configurer en appuyer sur F1 dans les options.</li>
+									<li>Je vous recommande de jouer en fenêtre native 2x si vous le pouvez, ou en 1x. Le plein écran déforme un peu les graphismes pour s’adapter à l’écran, et c’est un peu moins esthétique qu’en apparence native. Accessible via les options en F1.</li>
+									<li>Amusez-vous bien !</li>
+								</ol>
+							</div>
+						</AccordionContent>
+					</AccordionItem>
+				</Accordion>
+			</SectionProse>
+		</SectionContent>
 	</Section>
 	<Section style={"background-color: #A27F50"} class="text-justify gap-8 flex flex-col items-center justify-center p-4 px-24">
-		<p class="font-bold">Merci à tous pour avoir suivi la traduction de LISA : The Painful !</p>
-		<p>Il y a un an, créer une traduction de LISA n’était pour moi qu’un petit rêve passager. Puis les mois passèrent, et toujours pas un seul projet de traduction français à l’horizon. C’est à ce moment que je me décidai enfin à m’y mettre. Ce n’était pas très facile au début, mais plus j’avançais dans le projet, plus je me rendais compte que ce n’était pas qu’une utopie. Il ne s’agit pour moi pas que d’une simple satisfaction personnelle, c’est un moment sacrément important de ma vie. Ce projet m’a permis d’acquérir une plus grande confiance en moi et ma capacité à terminer quelque chose qui me tient réellement à cœur : Créer quelque chose que les autres pourront apprécier grâce à mes efforts. Il n’y a rien de plus satisfaisant que de savoir que j’ai pu contribuer à cette excellente et unique oeuvre qu’est LISA. Merci à Austin Jorgensen, et tout ceux qui m’ont aidé à rendre ce projet possible.</p>
+		<SectionContent>
+			<SectionProse>
+				<p class="font-bold">Merci à tous pour avoir suivi la traduction de LISA : The Joyful !</p>
+				<p>Il y a un an, créer une traduction de LISA n’était pour moi qu’un petit rêve passager. Puis les mois passèrent, et toujours pas un seul projet de traduction français à l’horizon. C’est à ce moment que je me décidai enfin à m’y mettre. Ce n’était pas très facile au début, mais plus j’avançais dans le projet, plus je me rendais compte que ce n’était pas qu’une utopie. Il ne s’agit pour moi pas que d’une simple satisfaction personnelle, c’est un moment sacrément important de ma vie. Ce projet m’a permis d’acquérir une plus grande confiance en moi et ma capacité à terminer quelque chose qui me tient réellement à cœur : Créer quelque chose que les autres pourront apprécier grâce à mes efforts. Il n’y a rien de plus satisfaisant que de savoir que j’ai pu contribuer à cette excellente et unique oeuvre qu’est LISA. Merci à Austin Jorgensen, et tout ceux qui m’ont aidé à rendre ce projet possible.</p>
+			</SectionProse>
+		</SectionContent>
 	</Section>
-	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col items-center justify-center p-4 px-24">
+	<Section style={"background-color: #A27F50"} class="text-justify gap-8 flex flex-col items-center justify-center p-4 px-24">
 		<SectionContent>
 			<SectionProse>
 				<h1 class="text-2xl">Crédits :</h1>
