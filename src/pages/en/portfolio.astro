@@ -97,37 +97,37 @@ import Soundcloud from '@/components/Soundcloud.astro'
 						<li class="mt-8 flex flex-col">
 							<span class="font-bold underline text-lg">{cat3.entries.entry1.date}</span>
 							<div class="flex flex-col">
+								<div class="flex flex-col">
+									<span>{cat3.entries.entry1.flavourText} <a href={cat3.entries.entry1.link}><span class="underline font-bold">{cat3.entries.entry1.name}</span></a> by <a href={cat3.entries.entry1.link2}><span class="font-bold underline">{cat3.entries.entry1.circle}</span></a></span>
+								</div>
 								<a href={cat3.entries.entry1.link} class="w-fit">
 									<ImageAstroComponent inferSize={true} src={stellarSanctuary} height={128} class="w-full h-full" class="p-4 pl-0"/>
 								</a>
-								<div class="flex flex-col">
-									<span>{cat3.entries.entry1.flavourText} <a href={cat3.entries.entry1.link}><span class="underline font-bold">{cat3.entries.entry1.name}</span></a> by <a href={cat3.entries.entry1.link2}><span class="font-bold underline">{cat3.entries.entry1.circle}</span></a></span>
-									<span class="italic">{cat3.entries.entry1.role}</span>
-								</div>
+								<span class="italic">{cat3.entries.entry1.role}</span>
 							</div>
 						</li>
 						<li class="mt-8 flex flex-col">
 							<span class="font-bold underline text-lg">{cat3.entries.entry2.date}</span>
 							<div class="flex flex-col">
+								<div class="flex flex-col">
+									<span>{cat3.entries.entry2.flavourText} <a href={cat3.entries.entry2.link}><span class="underline font-bold">{cat3.entries.entry2.name}</span></a> by <a href={cat3.entries.entry2.link2}><span class="font-bold underline">Krankees</span></a> & <a href={cat3.entries.entry2.link3}><span class="font-bold underline">NobiMana</span></a></span>
+								</div>
 								<a href={cat3.entries.entry2.link} class="w-fit">
 									<ImageAstroComponent inferSize={true} src={touhou} height={128} class="p-4 pl-0"/>
 								</a>
-								<div class="flex flex-col">
-									<span>{cat3.entries.entry2.flavourText} <a href={cat3.entries.entry2.link}><span class="underline font-bold">{cat3.entries.entry2.name}</span></a> by <a href={cat3.entries.entry2.link2}><span class="font-bold underline">Krankees</span></a> & <a href={cat3.entries.entry2.link3}><span class="font-bold underline">NobiMana</span></a></span>
-									<span class="italic">{cat3.entries.entry2.role}</span>
-								</div>
+								<span class="italic">{cat3.entries.entry2.role}</span>
 							</div>
 						</li>
 						<li class="mt-8 flex flex-col">
 							<span class="font-bold underline text-lg">{cat3.entries.entry3.date}</span>
 							<div class="flex flex-col">
+								<div class="flex flex-col">
+									<span>{cat3.entries.entry3.flavourText} <a href={cat3.entries.entry3.link}><span class="underline font-bold">{cat3.entries.entry3.name}</span></a> by <a href={cat3.entries.entry3.link2}><span class="font-bold underline">{cat3.entries.entry3.circle}</span></a></span>
+								</div>
 								<a href={cat3.entries.entry3.link} class="w-fit">
 									<ImageAstroComponent inferSize={true} src={vividStasis} height={128} class="p-4 pl-0"/>
 								</a>
-								<div class="flex flex-col">
-									<span>{cat3.entries.entry3.flavourText} <a href={cat3.entries.entry3.link}><span class="underline font-bold">{cat3.entries.entry3.name}</span></a> by <a href={cat3.entries.entry3.link2}><span class="font-bold underline">{cat3.entries.entry3.circle}</span></a></span>
-									<span class="italic">{cat3.entries.entry3.role}</span>
-								</div>
+								<span class="italic">{cat3.entries.entry3.role}</span>
 							</div>
 						</li>
 				</ul>

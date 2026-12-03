@@ -40,7 +40,7 @@ const translations = '/' + Astro.currentLocale + '/translations'
 
 const commissions = '/' + Astro.currentLocale + '/commissions'
 
-const credits = '/' + Astro.currentLocale + '/credits'
+const portfolio = '/' + Astro.currentLocale + '/portfolio'
 
 
 
@@ -102,9 +102,9 @@ const socials = ["mailto:fivda@protonmail.com", "https://x.com/Fivda_", "https:/
 								Commissions
 							</NavigationMenuLink>
 						</NavigationMenuItem>
-						<NavigationMenuItem value="credits">
-							<NavigationMenuLink href={credits} class={navigationMenuTriggerStyle()} class="bg-none p-4 hover: hover:bg-yellow-700/30 focus:bg-yellow-700/30">
-								{t('nav.credits')}
+						<NavigationMenuItem value="portfolio">
+							<NavigationMenuLink href={portfolio} class={navigationMenuTriggerStyle()} class="bg-none p-4 hover: hover:bg-yellow-700/30 focus:bg-yellow-700/30">
+								{t('nav.portfolio')}
 							</NavigationMenuLink>
 						</NavigationMenuItem>
 						<Switcher />
