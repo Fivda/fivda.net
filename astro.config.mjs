@@ -17,7 +17,6 @@ export default defineConfig({
     remotePatterns: [
       {
         protocol: "https",
-        hostname: 'fivda.s-ul.eu',
       }
     ]
   },
