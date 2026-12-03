@@ -16,7 +16,7 @@ const formattedDate = newDate.toLocaleDateString('en-US', options);
 		{
 			image && 
 			<a href={url} class="w-fit p-10">
-				<Image quality={100} src={image.url} alt={image.alt} class="w-fit"/>
+				<Image src={image.url} alt={image.alt} class=""/>
 			</a>
 		}
 		<p class="m-0! text-sm">{formattedDate}</p>
