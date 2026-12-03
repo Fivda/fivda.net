@@ -16,24 +16,24 @@ const paragraph5 = commissions.paragraph5
 ---
 
 <Layout>
-	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-row items-center justify-center text-justify p-4 px-24">
+	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-row items-center justify-center p-4 px-24">
 		<SectionContent>
 			<SectionProse>
-				<h1 class="text-lg">{paragraph1.title}</h1>
+				<h1 class="text-center">{paragraph1.title}</h1>
 				<p>{paragraph1.body}</p>
 			</SectionProse>
 			<SectionProse>
-				<h1 class="text-lg">{paragraph2.title}</h1>
+				<h1 class="text-center">{paragraph2.title}</h1>
 				<p>{paragraph2.body1}</p>
-				<h2 class="text-xs">{paragraph2.subtitles[1]}</h2>
+				<h3 class="text-lg!">{paragraph2.subtitles[1]}</h3>
 				<ul>
 					{Object.values(paragraph2.lists.list1).map((item, index) => <li key={index}>{item}</li>)}
 				</ul>
-				<h2 class="text-xs">{paragraph2.subtitles[2]}</h2>
+				<h3 class="text-lg!">{paragraph2.subtitles[2]}</h3>
 				<ul>
 					{Object.values(paragraph2.lists.list2).map((item, index) => <li key={index}>{item}</li>)}
 				</ul>
-				<h2 class="text-xs">{paragraph2.subtitles[3]}</h2>
+				<h3 class="text-lg!">{paragraph2.subtitles[3]}</h3>
 				<p>{paragraph2.body2}</p>
 				<ul>
 					{Object.values(paragraph2.lists.list3).map((item, index) => <li key={index}>{item}</li>)}
@@ -41,10 +41,10 @@ const paragraph5 = commissions.paragraph5
 				<p>{paragraph2.body3}</p>
 			</SectionProse>
 			<SectionProse>
-				<h1 class="text-lg">{paragraph3.title}</h1>
+				<h1 class="text-center">{paragraph3.title}</h1>
 				<p>{paragraph3.body1}</p>
 				<p>{paragraph3.body2}</p>
-				<h2 class="text-xs">{paragraph3.subtitle1}</h2>
+				<h3 class="text-lg!">{paragraph3.subtitle1}</h3>
 				<ul>
 					{Object.values(paragraph3.lists).slice(0, 4).map((item, index) => <li key={index}>{item}</li>)}
 					<li class="font-bold">{paragraph3.lists[5]}</li>
@@ -56,7 +56,7 @@ const paragraph5 = commissions.paragraph5
 						</ul>
 					</li>
 					{Object.values(paragraph3.lists).slice(10, 14).map((item, index) => <li key={index}>{item}</li>)}
-				</ul>
+				
 				<li>
 					{paragraph3.lists[15]}
 					<ul>
@@ -64,17 +64,18 @@ const paragraph5 = commissions.paragraph5
 					</ul>
 				</li>
 				<li>{paragraph3.lists[17]}</li>
+				</ul>
 
-				<h2 class="text-xs">{paragraph3.subtitle2}</h2>
+				<h3 class="text-lg!">{paragraph3.subtitle2}</h3>
 				{Object.values(paragraph3.lists).slice(17, 22).map((item, index) => <li key={index}>{item}</li>)}
 
-				<h2 class="text-xs">{paragraph3.subtitle3}</h2>
+				<h3 class="text-lg!">{paragraph3.subtitle3}</h3>
 				<p>{paragraph3.body3}</p>
 				<p>{paragraph3.body4}</p>
 				<p>{paragraph3.body5}</p>
 			</SectionProse>
 			<SectionProse>
-				<h1 class="text-lg">{paragraph4.title}</h1>
+				<h1 class="text-center">{paragraph4.title}</h1>
 				<p>{paragraph4.body}</p>
 				<ul>
 					<li>
@@ -87,7 +88,7 @@ const paragraph5 = commissions.paragraph5
 				</ul>
 			</SectionProse>
 			<SectionProse>
-				<h1 class="text-lg">{paragraph5.title}</h1>
+				<h1 class="text-center">{paragraph5.title}</h1>
 				<p class="font-bold">{paragraph5.body}</p>
 				<p class="italic">{paragraph5.other}</p>
 			</SectionProse>
