@@ -1,0 +1,146 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import ImageAstroComponent from '@/components/ui/image/image.astro';
+
+import lisaBanner from "@/images/lisa_banner.webp"
+import lisaJoyBtn from "@/images/lisaJoy button.png"
+import lisaPainBtn from "@/images/lisaPain button.png"
+import steamBtn from "@/images/steam button.png"
+
+import test from "public/test.png"
+
+import install1 from "@/images/install1.png"
+import install2 from "@/images/install2.png"
+import install3 from "@/images/install3.png"
+import install4 from "@/images/install4.png"
+import install5 from "@/images/install5.png"
+import install6 from "@/images/install6.png"
+import install7 from "@/images/install7.png"
+
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+
+import translations from "@/data/translations.json";
+
+import { Section, SectionProse, SectionActions, SectionContent } from '@/components/ui/section';
+import SectionContent from '@/components/ui/section/section-content.astro';
+import Button from '@/components/ui/button/button.astro';
+import { Image } from 'astro/components/Image.astro';
+
+import { YouTube } from 'astro-embed';
+
+function useTranslations() {
+  for (let i = 1; i <= 5; i++) {
+    // modified code here
+    if (translations.description[i]) {
+      return {
+        description: translations.description[i]
+      };
+    }
+  }
+}
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+	<Section class="h-1/4 bg-cover bg-center bg-no-repeat" style={`background-image: url(${lisaBanner.src})`}>
+	</Section>
+	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-row items-center justify-center p-4 px-24">
+		<SectionContent class="text-justify">
+			<SectionProse>
+				<ul class="list-none!">
+					{Array.from({length: 5}, (_, i) => i + 1).map(i => (
+						<li key={i}>{translations.description[i]}</li>
+					))}
+				</ul>
+			</SectionProse>
+			<YouTube id="https://www.youtube.com/watch?v=1M9I34DQ2yM"/>
+		</SectionContent>
+	</Section>
+	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col items-center justify-center p-4 px-24">
+		<SectionContent>
+			<SectionProse>
+				<a href="http://store.steampowered.com/app/335670/LISA/?l=french">
+					<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={steamBtn} />
+				</a>
+				<Accordion className="max-w-lg rounded-lg border gap-8">
+					<AccordionItem value="item-1" className="border-b px-4 last:border-b-0">
+						<AccordionTrigger class="text-2xl">Téléchargement et guide d'installation (Lisa: The Painful)</AccordionTrigger>
+						<AccordionContent>
+							<div class="flex justify-center items-center flex-col w-full h-auto gap-2">
+								<a href="/downloads/Painful.zip" download="Lisa The Painful 1.4.zip">
+									<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={lisaPainBtn} />
+								</a>
+								<h2 class="text-xl">Pour PC :</h2>
+								<ol class="list-decimal list-inside text-lg gap-2">
+									<li>Tout d’abord, ils vous faut acheter le jeu sur steam et le télécharger si ce n’est pas déjà fait, car c’est absolument nécessaire. N’hésitez pas à acheter l’édition complète du jeu qui contient Joyful, une extension très importante.</li>
+									<li>Téléchargez le patch.</li>
+									<li>Accédez au dossier de votre jeu LISA via Steam. Pour cela, faites clic droit sur le jeu puis allez dans « Propriétés », puis « Parcourir les fichiers locaux » dans le troisième onglet.
+										<ImageAstroComponent class="w-fit" src={install1} />
+										<ImageAstroComponent class="w-fit" src={install2} /></li>
+									<li>Ouvrez ou décompressez « Lisa The Painful FR 1.4.zip » quelque part, puis déplacez « Game.rgss3a » de « Lisa The Painful FR 1.4.zip » dans le dossier Steam du jeu pour remplacer l’ancien avec la version traduite.</li>
+									<li>Et c’est tout ! Vous devriez pouvoir lancer le jeu via Steam normalement. Si malgré tout vous avez un problème, contactez nous. N’hésitez pas à partager vos aventures avec le hashtag #lisarpgfr sur twitter ! Si vous souhaitez corriger des erreurs et des fautes, n’hésitez pas à rejoindre le <span class="underline"><a href="https://discord.gg/AjhfScK">discord</a></span> !</li>
+									<h2 class="text-xl mt-4">Pour MAC :</h2>
+								</ol>
+								<p class="text-lg gap-2">Faites la même chose qu’au dessus, mais pour accéder au vrai contenu du jeu, faites clic droit sur l’application LISA, et affichez le contenu du paquet pour avoir accès à game.rgss3a.
+									<ImageAstroComponent class="w-fit" src={install3} />
+									<ImageAstroComponent class="w-fit" src={install4} />
+								</p>
+								<p class="text-lg">Au niveau des contrôles, voici quelques recommandations :</p>
+								<ol class="list-disc list-inside text-lg gap-2">
+									<li>Si certains combos liés au clavier ne fonctionnent pas, essayez de passer votre clavier en QWERTY via le raccourci Alt+Shift .</li>
+									<li>Préférez le clavier à la manette. C’est plus confortable et adapté sur un clavier qu’une manette, mais vous pouvez la configurer en appuyer sur F1 dans les options.</li>
+									<li>Je vous recommande de jouer en fenêtre native 2x si vous le pouvez, ou en 1x. Le plein écran déforme un peu les graphismes pour s’adapter à l’écran, et c’est un peu moins esthétique qu’en apparence native. Accessible via les options en F1.</li>
+									<li>Amusez-vous bien !</li>
+								</ol>
+							</div>
+						</AccordionContent>
+					</AccordionItem>
+				</Accordion>
+			</SectionProse>
+		</SectionContent>
+	</Section>
+	<Section style={"background-color: #A27F50"} class="text-justify gap-8 flex flex-col items-center justify-center p-4 px-24">
+		<SectionContent>
+			<SectionProse>
+				<p class="font-bold">Merci à tous pour avoir suivi la traduction de LISA : The Painful !</p>
+				<p>Il y a un an, créer une traduction de LISA n’était pour moi qu’un petit rêve passager. Puis les mois passèrent, et toujours pas un seul projet de traduction français à l’horizon. C’est à ce moment que je me décidai enfin à m’y mettre. Ce n’était pas très facile au début, mais plus j’avançais dans le projet, plus je me rendais compte que ce n’était pas qu’une utopie. Il ne s’agit pour moi pas que d’une simple satisfaction personnelle, c’est un moment sacrément important de ma vie. Ce projet m’a permis d’acquérir une plus grande confiance en moi et ma capacité à terminer quelque chose qui me tient réellement à cœur : Créer quelque chose que les autres pourront apprécier grâce à mes efforts. Il n’y a rien de plus satisfaisant que de savoir que j’ai pu contribuer à cette excellente et unique oeuvre qu’est LISA. Merci à Austin Jorgensen, et tout ceux qui m’ont aidé à rendre ce projet possible.</p>
+			</SectionProse>
+		</SectionContent>
+	</Section>
+	<Section style={"background-color: #A27F50"} class="text-justify gap-8 flex flex-col items-center justify-center p-4 px-24">
+		<SectionContent>
+			<SectionProse>
+				<h1 class="text-2xl">Crédits :</h1>
+				<ul class="list-disc underline text-left">
+					<li><a href="https://twitter.com/COMETandCROW">Austin Jorgensen</a></li>
+					<li><a href="https://twitter.com/Dwimepon">Dwimepon</a></li>
+					<li><a href="https://twitter.com/InstantFruitey">a</a>InstantFruitey</li>
+					<li><a href="https://twitter.com/DevilW0lf">DevilWolf</a></li>
+					<li><a href="https://twitter.com/Ledgyworth">Ledgyworth</a></li>
+					<li><a href="https://twitter.com/LISARPGFR">LISARPGFR (Twitter)</a></li>
+				</ul>
+			</SectionProse>
+		</SectionContent>
+	</Section>
+	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col items-center justify-center p-4 px-24">
+		<SectionContent>
+			<SectionProse>
+				<h1 class="text-2xl">FAQ :</h1>
+				<p class="list-disc text-left">
+					Si vous avez des questions, n’hésitez pas à mentionner <span class="underline"><a href="https://twitter.com/LISARPGFR">@LISARPGFR</a></span> en précisant qu’il s’agit de la FAQ du site ou en contactant le traducteur par mail à <span class="underline"><a href="mailto:fivdaaurion@gmail.com">fivdaaurion@gmail.com</a></span> !
+				</p>
+				<q class="italic">De quels traducteurs t’es tu inspiré pour la traduction?</q>
+				<p>A vrai dire, aucun. Pour moi, une traduction doit s’adapter au script d’origine, il ne devrait pas y avoir d’inspirations venant d’autres traducteurs, qui font déjà un travail très différent en fonction du projet. Il suffit de voir la différence entre Pokémon Version Noire et Le Sanglot des Cigales, alors qu’il s’agit du même traducteur.</p>
+				<q class="italic">As-tu utilisé des références particulières?</q>
+				<p>Encore une fois, aucune. Je traduis sur le tas, directement, me fiant à mon instinct et en me demandant qu’est-ce qui collerait le mieux avec le contexte.</p>
+				<q class="italic">As-tu l’impression d’avoir pris beaucoup de liberté avec l’oeuvre originale ?</q>
+				<p>Alors oui et non. Je traduis directement depuis les boîtes de texte en gros, et je cherche d’abord à retranscrire le motif du message ou du mot directement en français pour voir si ça colle bien même après la barrière linguistique. Si ça colle pas trop, je cherche à imaginer ce qu’un français lambda dirait pour exprimer un sentiment. De ce point de vue j’imagine que j’ai pris des libertés, autrement, les plus grandes libertés restent quand j’ai détourné les blagues, noms et jeux de mots pour les « franciser », en suivant le même principe.</p>
+				<q class="italic">Feras-tu des traductions de fangames LISA, comme the Hopeful ou the Pointless ? Ou encore de certains mods, comme LISA the Joyful : Arkantos ?</q>
+				<p>J'aimerais beaucoup, surtout The Pointless, mais malheureusement ce sont des jeux qui reçoivent des updates et corrections constantes, et la traduction via RPG Maker est assez compliquée dans ce genre de cas. Donc je pense que si j’en fait, j’en ferais seulement si il y a un jour des versions définitives (ou presque) des jeux.</p>
+			</SectionProse>
+		</SectionContent>
+	</Section>
+</Layout>
+

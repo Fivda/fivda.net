@@ -1,0 +1,138 @@
+---
+import Layout from '@/layouts/Layout.astro';
+
+import ImageAstroComponent from '@/components/ui/image/image.astro';
+
+
+import credits from "@/data/credits.json"
+
+const { cat1, cat2, cat3, lastUpdated } = credits
+import stellarSanctuary from '@/images/stellarSanctuary.png'
+import vividStasis from '@/images/vividStasis.png'
+import touhou from '@/images/fracturedTranscience.png'
+
+import { getLangFromUrl, useTranslations } from '@/data/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+import {Section, SectionContent, SectionProse } from '@/components/ui/section';
+import Soundcloud from '@/components/Soundcloud.astro'
+
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col p-4 px-2 md:px-24">
+		<SectionContent class="w-full! items-center">
+			<SectionProse class="w-full! max-w-10/12 md:max-w-8/12">
+				<p class="text-xl">{t('credits.intro')}<br>
+				{t('credits.lastUpdate')}{lastUpdated}</p>
+				<h1>{t('credits.cat1')}</h1>
+				<ul class="list-none!">
+					{Object.values(cat1.entries).map((entry, index) => {
+						return (
+							<li key={index} class="mt-8 flex flex-col">
+								{entry.soundcloud ? 
+									<span class="font-bold underline text-lg">{entry.date}</span>
+									<span class="text-lg">{entry.name}</span>
+									<Soundcloud url={entry.soundcloud} height={120}/>
+									<span class="italic">{entry.role}</span>
+									<span>{entry.flavourText} <a href={entry.link}><span class="underline font-bold">{entry.linkText}</span></a> by <a href={entry.link2}><span class="font-bold underline">{entry.linkText2}</span></a></span>
+
+									
+								: 	
+									<span class="font-bold underline text-lg">{entry.date}</span>
+									<div class="flex flex-row">
+										<div>
+											<a href={entry.link}>
+												<ImageAstroComponent inferSize={true} src={entry.image} height={128} width={128} class="p-4 pl-0"/>
+											</a>
+										</div>
+										<div class="flex flex-col">
+											<span class="font-bold underline"><a class="text-lg" href={entry.link}>{entry.name}</a></span>
+											<span class="italic">{entry.role}</span>
+											<span>{entry.flavourText} <a href={entry.link}><span class="underline font-bold">{entry.linkText}</span></a> by <a href={entry.link2}><span class="font-bold underline">{entry.linkText2}</span></a></span>
+										</div>
+									</div>
+								}
+							</li>
+						);
+					})}
+				</ul>
+			</SectionProse>
+		</SectionContent>
+		<SectionContent class="w-full! items-center">
+			<SectionProse class="w-full! max-w-10/12 md:max-w-8/12">
+				<h1>{t('credits.cat2')}</h1>
+				<ul class="list-none!">
+					{Object.values(cat2.entries).map((entry, index) => {
+						return (
+							<li key={index} class="mt-8 flex flex-col">
+								<span class="font-bold underline text-lg">{entry.date}</span>
+								<div class="flex flex-row items-center">
+									<div>
+										<a href={entry.link}>
+											<ImageAstroComponent inferSize={true} src={entry.image} height={128} width={128} class="p-4 pl-0"/>
+										</a>
+									</div>
+									<div class="flex flex-col">
+										<span>{entry.flavourText} <a href={entry.link}><span class="underline font-bold">{entry.name}</span></a><br/> by <a href={entry.link2}><span class="font-bold underline">{entry.circle}</span></a></span>
+										<span class="italic">{entry.role}</span>
+									</div>
+								</div>
+							</li>
+						);
+					})}
+				</ul>
+			</SectionProse>
+		</SectionContent>
+		<SectionContent class="w-full! items-center">
+			<SectionProse class="w-full! max-w-10/12 md:max-w-8/12">
+				<h1>{t('credits.cat3')}</h1>
+				<ul class="list-none!">
+					{/* Not using a .map because games have more specific projects */}
+						<li class="mt-8 flex flex-col">
+							<span class="font-bold underline text-lg">{cat3.entries.entry1.date}</span>
+							<div class="flex flex-col">
+								<div class="flex flex-col">
+									<span>{cat3.entries.entry1.flavourText} <a href={cat3.entries.entry1.link}><span class="underline font-bold">{cat3.entries.entry1.name}</span></a> by <a href={cat3.entries.entry1.link2}><span class="font-bold underline">{cat3.entries.entry1.circle}</span></a></span>
+								</div>
+								<a href={cat3.entries.entry1.link} class="w-fit">
+									<ImageAstroComponent inferSize={true} src={stellarSanctuary} height={128} class="w-full h-full" class="p-4 pl-0"/>
+								</a>
+								<span class="italic">{cat3.entries.entry1.role}</span>
+							</div>
+						</li>
+						<li class="mt-8 flex flex-col">
+							<span class="font-bold underline text-lg">{cat3.entries.entry2.date}</span>
+							<div class="flex flex-col">
+								<div class="flex flex-col">
+									<span>{cat3.entries.entry2.flavourText} <a href={cat3.entries.entry2.link}><span class="underline font-bold">{cat3.entries.entry2.name}</span></a> by <a href={cat3.entries.entry2.link2}><span class="font-bold underline">Krankees</span></a> & <a href={cat3.entries.entry2.link3}><span class="font-bold underline">NobiMana</span></a></span>
+								</div>
+								<a href={cat3.entries.entry2.link} class="w-fit">
+									<ImageAstroComponent inferSize={true} src={touhou} height={128} class="p-4 pl-0"/>
+								</a>
+								<span class="italic">{cat3.entries.entry2.role}</span>
+							</div>
+						</li>
+						<li class="mt-8 flex flex-col">
+							<span class="font-bold underline text-lg">{cat3.entries.entry3.date}</span>
+							<div class="flex flex-col">
+								<div class="flex flex-col">
+									<span>{cat3.entries.entry3.flavourText} <a href={cat3.entries.entry3.link}><span class="underline font-bold">{cat3.entries.entry3.name}</span></a> by <a href={cat3.entries.entry3.link2}><span class="font-bold underline">{cat3.entries.entry3.circle}</span></a></span>
+								</div>
+								<a href={cat3.entries.entry3.link} class="w-fit">
+									<ImageAstroComponent inferSize={true} src={vividStasis} height={128} class="p-4 pl-0"/>
+								</a>
+								<span class="italic">{cat3.entries.entry3.role}</span>
+							</div>
+						</li>
+				</ul>
+			</SectionProse>
+		</SectionContent>
+	</Section>
+</Layout>
+

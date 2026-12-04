@@ -35,9 +35,9 @@ const langUI = getLangFromUrl(Astro.url);
 const t = useTranslations(langUI);
 ---
 
-<Section style={"background-color: #A27F50"}>
-    <SectionContent class="">
-        <SectionProse class="">
+<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col p-4 px-2 md:px-24">
+		<SectionContent class="w-full! items-center">
+			<SectionProse class="w-full! max-w-10/12 md:max-w-8/12">
             <h2>{t('blog.title')}</h2>
             {sortedPosts && sortedPosts.length > 0 ? (
                 <ul class="">
