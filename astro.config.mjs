@@ -16,7 +16,7 @@ export default defineConfig({
     domains: ["docs.astro.build"],
     remotePatterns: [
       {
-        protocol: "https"
+        protocol: "https",
       }
     ]
   },

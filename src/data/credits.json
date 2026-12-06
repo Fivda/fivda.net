@@ -1,0 +1,562 @@
+{
+	"cat1": {
+		"title": "Music",
+		"entries": {
+			"entry1": {
+				"date": "2026.11.15",
+				"name": "“Attack of the Killer Queen (Fivda’s “Musa Sorbet” Remix)”",
+				"role": "Arrangement (as Fivda)",
+				"link": "https://www.youtube.com/watch?v=E0CRqfs4XHM",
+				"link2": "https://resonantunion.com",
+				"soundcloud": "https://soundcloud.com/fivda/killerqueen",
+				"flavourText": "Featured as Disc 1, Track 8 on",
+				"linkText": "“ANOTHERSIDE -Eternal Night-”",
+				"linkText2": "Resonant Union",
+				"image": ""
+			},
+			"entry2": {
+				"date": "2026.06.27",
+				"name": "“ReAwakening”",
+				"role": "Arrangement (as DJ ROUGE-GORGE)",
+				"soundcloud": "https://soundcloud.com/dj-rouge-gorge/reawakening",
+				"flavourText": "Featured as Track 18 on",
+				"linkText": "“LA-MULANA -Songs of the 8th Child-”",
+				"linkText2": "KodamaSounds & Enga Musica",
+				"link": "https://kodamasoft.net/releases/la-mulana",
+				"link2": "https://www.youtube.com/channel/UCnIklvk2yKUdcbIrGldApNg/about",
+				"image": ""
+			},
+			"entry3": {
+				"date": "2025.10.31",
+				"name": "“fundamentally dysfunctional”",
+				"role": "Composer & Arranger (as Fivda)",
+				"link": "https://kodamasoft.net/releases/yggdrasil",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/fivda/fundamentally-dysfunctional",
+				"flavourText": "Featured as Track 15 on",
+				"linkText": "“YGGDRASIL: KodamaSounds 5th Anniversary Album”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry4": {
+				"date": "2025.07.19",
+				"name": "“sunken archive breakZ” by Tee-vee",
+				"role": "Narration (as Fivda)",
+				"link": "https://www.youtube.com/watch?v=POahcc8x-fE",
+				"link2": "https://resonantunion.com",
+				"soundcloud": "https://soundcloud.com/tee-vee-novae/sunken-archive-breakz",
+				"flavourText": "Featured as Disc 2, Track 5 on",
+				"linkText": "“Everlasting Ethos”",
+				"linkText2": "Resonant Union",
+				"image": ""
+			},
+			"entry5": {
+				"date": "2025.05.24",
+				"name": "“heptagramme” by l’avenir proche feat. Fivda",
+				"role": "Voices (as Fivda)",
+				"link": "https://www.hajimeli.net/soundtrack/vs-ost-future",
+				"link2": "https://www.hajimeli.net",
+				"soundcloud": "",
+				"flavourText": "Featured as Track 12 on",
+				"linkText": "“vivid/stasis Soundtrack: FUTURE DISC”",
+				"linkText2": "Hajimeli",
+				"image": "https://static.wikitide.net/vividstasiswiki/3/36/Heptagramme_jacket.png"
+			},
+			"entry6": {
+				"date": "2025.02.09",
+				"name": "“VOID ELEVATOR” by blobdash",
+				"role": "Narration (as Fivda)",
+				"link": "https://osu.ppy.sh/beatmapsets/2321390#taiko/4973346",
+				"link2": "https://blobdash.carrd.co",
+				"soundcloud": "https://soundcloud.com/blobdash/void-elevator",
+				"flavourText": "made for",
+				"linkText": "Expert Global Taiko Showdown 2025 RO64 Tiebreaker",
+				"linkText2": "blobdash",
+				"image": ""
+			},
+			"entry7": {
+				"date": "2024.10.27",
+				"name": "“Mistemper”",
+				"role": "Composer & Arranger (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-hollow-horizons",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/fivda/mistemper",
+				"flavourText": "Featured as Disc 1, Track 08 on",
+				"linkText": "“ECLECTIC RESONANCE hollow horizons”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry8": {
+				"date": "2024.08.31",
+				"name": "“Fangs Bared at God -overcome the divine.-” by Fivda vs DJ ROUGE-GORGE",
+				"role": "Arranger (as Fivda & DJ ROUGE-GORGE)",
+				"link": "https://www.youtube.com/watch?v=wHjv8pEAvDM",
+				"link2": "https://resonantunion.com",
+				"soundcloud": "https://soundcloud.com/fivda/overcome-the-divine",
+				"flavourText": "Featured as Track 17 on",
+				"linkText": "“Perfect Arrange Works ~Episode I~”",
+				"linkText2": "Resonant Union",
+				"image": ""
+			},
+			"entry9": {
+				"date": "2023.12.30",
+				"name": "“Étoile Défunte” by Fivda feat. Aamna, MB & worpp",
+				"role": "Arranger, Vocals & Lyrics (as Fivda)",
+				"link": "https://kodamasoft.net/releases/katamania",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/fivda/etoile-defunte",
+				"flavourText": "Featured as Track 14 on",
+				"linkText": "“Katamania!! -a Katamari tribute album-”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry10": {
+				"date": "2023.12.30",
+				"name": "“shabadabadababie.fbx.jpg” by l'avenir proche feat. Fivda",
+				"role": "Vocals (as Fivda)",
+				"link": "https://kodamasoft.net/releases/katamania",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "",
+				"flavourText": "Featured as Track 03 on",
+				"linkText": "“Katamania!! -a Katamari tribute album-”",
+				"linkText2": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0011.png"
+			},
+			"entry11": {
+				"date": "2023.11.12",
+				"name": "“SAPPHIC OVERDRIVE” by Fivda hijacked by DJ ROUGE-GORGE",
+				"role": "Arranger & Voice (as Fivda & DJ ROUGE-GORGE)",
+				"link": "https://kodamasoft.net/releases/gensokyo-party-vol4",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/fivda/sapphic-overdrive",
+				"flavourText": "Featured as Track 07 on",
+				"linkText": "“Gensokyo Party Vol. 4 DJ Koishi”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry12": {
+				"date": "2023.04.30",
+				"name": "“UPRISING” by blobdash feat. Fivda",
+				"role": "Narration (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-uprising",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/blobdash/uprising",
+				"flavourText": "Featured as Track 01 on",
+				"linkText": "“ECLECTIC RESONANCE UPRISING”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry13": {
+				"date": "2022.08.13",
+				"name": "“grotesquerie of the golden witch”",
+				"role": "Arranger (as Fivda)",
+				"link": "https://fragmentsofgratitude.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/fivda/grotesquerie-of-the-golden-witch",
+				"flavourText": "Featured as Track 15 on",
+				"linkText": "“Fragments of Gratitude -a When They Cry Tribute Album-”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry14": {
+				"date": "2022.04.24",
+				"name": "“Electric Genesis” by FrancisRave & Fivda",
+				"role": "Composer & Arranger (as Fivda)",
+				"link": "https://eclecticresonance-dusk.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/francisrave/electric-genesis-feat-fivda-eclectic-resonance-dusk",
+				"flavourText": "Featured as Track 10 on",
+				"linkText": "“ECLECTIC RESONANCE ~Dusk~”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry15": {
+				"date": "2021.12.30",
+				"name": "“Pride in her Blade, Pride in her Heart”",
+				"role": "Arranger (as Fivda)",
+				"link": "https://moonstruck-analogy.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/fivda/pride-in-her-blade-pride-in-her-heart",
+				"flavourText": "Featured as Track 05 on",
+				"linkText": "“Moonstruck Analogy -a TYPE-MOON tribute album-”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			},
+			"entry16": {
+				"date": "2021.12.30",
+				"name": "“Hiroari is Baroque”",
+				"role": "Arranger (as Fivda)",
+				"link": "https://gensokyo-party-2-vantablack.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"soundcloud": "https://soundcloud.com/fivda/hiroari-is-baroque",
+				"flavourText": "Featured as Track 11 on",
+				"linkText": "“Gensokyo Party Vol. 2 VANTABLACK”",
+				"linkText2": "KodamaSounds",
+				"image": ""
+			}
+		}
+	},
+	"cat2": {
+		"title": "Albums Staff Work",
+		"entries": {
+			"entry1": {
+				"date": "2026.10.25 (M3-Fall 2026)",
+				"name": "“ECLECTIC RESONANCE TREMOR”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-tremor",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/CD0007-8.png"
+				},
+			"entry2": {
+				"date": "2026.10.25 (M3-Fall 2026)",
+				"name": "“RE;ZEMURIA ~Symphonic Chronicles~”",
+				"role": "Supervisor & Planner (under Erithacus View)",
+				"link": "https://aethr.works/en/releases/aeth-001#chronicles",
+				"link2": "http://aethr.works/",
+				"circle": "AETHR WORKS",
+				"image": "https://aethr.works/assets/rezemuria/web/front-cover-600.webp"
+			},
+			"entry3": {
+				"date": "2026.10.04 (Fall Reitaisai 13)",
+				"name": "“Gensokyo Party Vol. 7 Moriya Barista 2”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/gensokyo-party-vol7",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0024.png"
+			},
+			"entry4": {
+				"date": "2026.07.03",
+				"name": "“COUNTERFEST HEROES 01”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://counterfest.kodamasoft.net/releases/counterfest-heroes-01",
+				"link2": "https://counterfest.kodamasoft.net",
+				"circle": "COUNTERFEST RECORDS",
+				"image": "https://counterfest.kodamasoft.net/assets/discography/covers/CFRC-0003.png"
+			},
+			"entry5": {
+				"date": "2026.06.27",
+				"name": "“LA-MULANA -Songs of the 8th Child-”",
+				"role": "Production Support (as Fivda)",
+				"link": "https://kodamasoft.net/releases/la-mulana",
+				"link2": "https://kodamasoft.net/releases/la-mulana",
+				"circle": "KodamaSounds & Enga Musica",
+				"image": "https://kodamasoft.net/assets/discography/covers/KSEM-0001.png"
+			},
+			"entry6": {
+				"date": "2026.04.26 (M3-Spring 2026)",
+				"name": "“ECLECTIC RESONANCE Detuned Alloy 2”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-detuned-alloy-2",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0023.png"
+			},
+			"entry7": {
+				"date": "2026.02",
+				"name": "“Gensokyo Party Moriya Barista -Analog Edition-”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://phantomsrecords.com/product/gensokyo-party-moriya-barista-analog-edition/",
+				"link2": "https://phantomsrecords.com",
+				"circle": "Phantoms Records",
+				"image": "https://phantomsrecords.com/wp-content/uploads/2026/01/baristacafe-scaled.png"
+			},
+			"entry8": {
+				"date": "2025.12.31 (C107)",
+				"name": "“YGGDRASIL: KodamaSounds 5th Anniversary Album”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/yggdrasil",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0022.png"
+			},
+			"entry9": {
+				"date": "2025.11.29",
+				"name": "“Touhou Fractured Transience Original Soundtrack”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/touhou-fractured-transience",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0021.png"
+			},
+			"entry10": {
+				"date": "2025.10.26 (M3-Fall 2025)",
+				"name": "“ECLECTIC RESONANCE Memories 2”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-memories-2",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/KSCD-0005~6.png"
+			},
+			"entry11": {
+				"date": "2025.10.26 (M3-Fall 2025)",
+				"name": "“ECLECTIC RESONANCE UPRISING 3”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-uprising-3",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/CD0003-4.png"
+			},
+			"entry12": {
+				"date": "2025.09.01",
+				"name": "“SpeedSTARS -a Ridge Racer tribute album-”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://counterfest.kodamasoft.net/releases/speedstars",
+				"link2": "https://counterfest.kodamasoft.net/releases/counterfest-heroes-01",
+				"circle": "COUNTERFEST RECORDS",
+				"image": "https://counterfest.kodamasoft.net/assets/discography/covers/CFRC-0001.png"
+			},
+			"entry13": {
+				"date": "2025.08.17 (C106)",
+				"name": "“ECLECTIC RESONANCE PARADISE”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-paradise",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0020.png"
+			},
+			"entry14": {
+				"date": "2025.08.17 (C106)",
+				"name": "“Lapis Lazuli / YOKAI”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/lapis-lazuli",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/CD0002.png"
+			},
+			"entry15": {
+				"date": "2025.08.17 (C106)",
+				"name": "“Phantasmal Metamorphosis / KoDyMaxx”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/phantasmal-metamorphosis",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/CD0001.png"
+			},
+			"entry16": {
+				"date": "2025.05.05 (Reitaisai 22)",
+				"name": "“Gensokyo Party Vol. 6 Border in Stasis”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/gensokyo-party-vol6",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0019.png"
+			},
+			"entry17": {
+				"date": "2025.04.27 (M3-Spring 2025)",
+				"name": "“ECLECTIC RESONANCE Escapism”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-escapism",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0018.png"
+			},
+			"entry18": {
+				"date": "2025.01.28",
+				"name": "“Project: DISRUPTION”",
+				"role": "Production & A&R (as Fivda)",
+				"link": "https://rollingbassline.bandcamp.com/album/project-disruption",
+				"link2": "https://rollingbassline.com",
+				"circle": "Rolling Bassline Recordings",
+				"image": "https://f4.bcbits.com/img/a1226323590_10.jpg"
+			},
+			"entry19": {
+				"date": "2024.10.27 (M3-Fall 2024)",
+				"name": "“ECLECTIC RESONANCE hollow horizons”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-hollow-horizons",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0017.png"
+			},
+			"entry20": {
+				"date": "2024.10.27 (M3-Fall 2024)",
+				"name": "“ECLECTIC RESONANCE Legendaria”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-legendaria",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0016.png"
+			},
+			"entry21": {
+				"date": "2024.08.11 (C104)",
+				"name": "“MIDNIGHT SYNDROME -a Grasshopper Manufacture tribute album-”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/midnight-syndrome",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0015.png"
+			},
+			"entry22": {
+				"date": "2024.06.16",
+				"name": "“Erithacus Rubecula (Fivda's Archived 2021~2023 Works)” (Self-published)",
+				"role": "Composer & Arranger (as Fivda & DJ ROUGE-GORGE)",
+				"link": "https://fivda.bandcamp.com/album/erithacus-rubecula-fivdas-archived-2021-2023-works",
+				"link2": "https://kodamasoft.net",
+				"circle": "Fivda & DJ ROUGE-GORGE",
+				"image": "https://f4.bcbits.com/img/a1470164348_10.jpg"
+			},
+			"entry23": {
+				"date": "2024.05.03 (Reitaisai 21)",
+				"name": "“Gensokyo Party Vol. 5 VANTABLACK 2”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/gensokyo-party-vol5",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0014.png"
+			},
+			"entry24": {
+				"date": "2024.04.28 (M3-Spring 2024)",
+				"name": "“ECLECTIC RESONANCE UPRISING 2”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-uprising-2",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0013.png"
+			},
+			"entry25": {
+				"date": "2024.04.28 (M3-Spring 2024)",
+				"name": "“ECLECTIC RESONANCE Memories”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-memories",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0012.png"
+			},
+			"entry26": {
+				"date": "2023.12.30 (C103)",
+				"name": "“Katamania!! -a Katamari tribute album-”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/katamania",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0011.png"
+			},
+			"entry27": {
+				"date": "2023.11.12 (Fall Reitaisai 10)",
+				"name": "“Gensokyo Party Vol. 4 DJ Koishi”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/gensokyo-party-vol4",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0010.png"
+			},
+			"entry28": {
+				"date": "2023.10.29 (M3-Fall 2023)",
+				"name": "“ECLECTIC RESONANCE Detuned Alloy”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-detuned-alloy",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0009.png"
+			},
+			"entry29": {
+				"date": "2023.04.30 (M3-Spring 2023)",
+				"name": "“ECLECTIC RESONANCE UPRISING”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/eclectic-resonance-uprising",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0008.png"
+			},
+			"entry30": {
+				"date": "2022.12.30 (C101)",
+				"name": "“Gensokyo Party Vol. 3 Moriya Barista”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://kodamasoft.net/releases/gensokyo-party-vol3",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://kodamasoft.net/assets/discography/covers/0007.jpg"
+			},
+			"entry31": {
+				"date": "2022.08.13 (C100)",
+				"name": "“Fragments of Gratitude -a When They Cry Tribute Album-”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://fragmentsofgratitude.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://64.media.tumblr.com/d2faf19f01ff3d56d93ade8dc458e663/57232443584304b2-d5/s2048x3072/ee30c24759ff2e296b01b7fa3a025ace6ccb0ce7.png"
+			},
+			"entry32": {
+				"date": "2022.04.24 (M3-Spring 2022)",
+				"name": "“ECLECTIC RESONANCE ~Dusk~”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://eclecticresonance-dusk.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://64.media.tumblr.com/e84dcaed9eef006422b7aea74c01488e/19652c1c348c9a55-5d/s2048x3072/7a79f08574e47d046a4fa99f5b0202d500197df7.jpg"
+			},
+			"entry33": {
+				"date": "2022.04.24 (M3-Spring 2022)",
+				"name": "“ECLECTIC RESONANCE ~Dawn~”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://eclecticresonance-dawn.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://64.media.tumblr.com/9582967cd36525265604a6a33ba6ba8c/f77d919aaeb2fb35-4c/s2048x3072/c6250c44b80d5ff6295a93423385bf7299430fab.jpg"
+			},
+			"entry34": {
+				"date": "2021.12.30 (C99)",
+				"name": "“Gensokyo Party Vol. 2 VANTABLACK”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://gensokyo-party-2-vantablack.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://64.media.tumblr.com/2939f9e3cc6d37d1054a968aa9285ebb/8dedc3936ba9ed85-44/s2048x3072/057e35f9ef57a4a6e23ec23d315a8f23c68848a1.png"
+			},
+			"entry35": {
+				"date": "2021.12.30 (C99)",
+				"name": "“Moonstruck Analogy -a TYPE-MOON tribute album-”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://moonstruck-analogy.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://64.media.tumblr.com/cfba3d79cc2f99053f105ad00da997cd/3793373e46ab363d-4c/s2048x3072/d52f3e36850e2adaa60bfba6c6b81c52bc66a519.png"
+			},
+			"entry36": {
+				"date": "2020.12.30 (Air Comiket 2)",
+				"name": "“Gensokyo Party Vol. 1”",
+				"role": "Supervisor & Planner (as Fivda)",
+				"link": "https://gensokyo-party-vol1.tumblr.com",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": "https://64.media.tumblr.com/1884545c47d066387174ce550292cbf8/14f8411ed8ef3342-19/s2048x3072/572b47095be5dabfd15a8cf019a07baea3219833.jpg"
+			}
+		}
+	},
+	"cat3": {
+		"title": "Games",
+		"entries": {
+			"entry1": {
+				"date": "TBD",
+				"name": "“KODAMA COMET -Stellar Sanctuary”",
+				"role": "Director & Writer (as Fivda)",
+				"link": "https://kodamasoft.net/kodamasoft/stellar-sanctuary/",
+				"link2": "https://kodamasoft.net",
+				"circle": "KodamaSounds",
+				"image": ""
+			},
+			"entry2": {
+				"date": "2025.11.29",
+				"name": "“Touhou Fractured Transience”",
+				"role": "Music Director & Supervisor (as Fivda)",
+				"link": "https://krankees.itch.io/touhou-fractured-transcience",
+				"link2": "https://x.com/Krankees21",
+				"link3": "https://x.com/NobiMana",
+				"circle": "",
+				"image": ""
+			},
+			"entry3": {
+				"date": "2024.12.28",
+				"name": "“vivid/stasis”",
+				"role": "Voices on “heptagramme” by l’avenir proche",
+				"link": "https://store.steampowered.com/app/2093940/vividstasis/",
+				"link2": "https://www.hajimeli.net",
+				"circle": "Hajimeli",
+				"image": ""
+			}
+		}
+	},
+	"lastUpdated": "December, 05th 2026"
+}

@@ -1,0 +1,55 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import ImageAstroComponent from '@/components/ui/image/image.astro';
+
+import lisaBanner from "@/images/lisa_banner.webp"
+import lisaJoyBtn from "@/images/lisaJoy button.png"
+import lisaPainBtn from "@/images/lisaPain button.png"
+import steamBtn from "@/images/steam button.png"
+
+import install1 from "@/images/install1.png"
+import install2 from "@/images/install2.png"
+import install3 from "@/images/install3.png"
+import install4 from "@/images/install4.png"
+import install5 from "@/images/install5.png"
+import install6 from "@/images/install6.png"
+import install7 from "@/images/install7.png"
+
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+
+import translations from "@/data/translations.json";
+
+import { Section, SectionProse, SectionActions, SectionContent } from '@/components/ui/section';
+import SectionContent from '@/components/ui/section/section-content.astro';
+import Button from '@/components/ui/button/button.astro';
+import { Image } from 'astro/components/Image.astro';
+
+import { YouTube } from 'astro-embed';
+
+function useTranslations() {
+  for (let i = 1; i <= 5; i++) {
+    // modified code here
+    if (translations.description[i]) {
+      return {
+        description: translations.description[i]
+      };
+    }
+  }
+}
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+	<Section class="h-1/4 bg-cover bg-center bg-no-repeat" style={`background-image: url(${lisaBanner.src})`}>
+	</Section>
+	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-row items-center justify-center p-4 md:px-24">
+		<SectionContent class="text-justify">
+			<SectionProse>
+				<h1 class="text-3xl">In construction</h1>
+			</SectionProse>
+		</SectionContent>
+	</Section>
+</Layout>
+

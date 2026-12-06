@@ -14,7 +14,7 @@ M3 is a phenomenal event that anyone somewhat related to the DTM/Doujin communit
 
 Now that we’ve scared off enough people to get down to the very details of the core of M3 - it’s time to explain why I’m doing such a niche and specific guide in the first place. This guide is aimed with circle participants in mind, and not going in as a fan. Although some advice can apply to everyone, this mainly concerns circle participants.
 
-![Astro](https://fivda.s-ul.eu/wJF6Po6L)
+![Astro](images/blog02-01.webp)
 
 # Personal Experience
 (You can skip to "Organization, Timing, Mapping" if you want to skip the rambling)
@@ -42,18 +42,18 @@ I talk about planning out a schedule/route in further details below, but do note
 At this time, the event still happens at Tokyo Ryuutsu Center. You can try to look up information about it, but it feels like even in Japanese, it’s a living NIGHTMARE to figure out any sort of proper visual guide about what to expect of the overall structure. The map itself of the two buildings somewhat helps, sure, but it’s the outside structure of the center that’s a headache to properly understand.
 ## Help! I've been reincarnated as a doujin fan in the west, and I can't figure out the architecture of Tokyo Ryutsu Center?!
 Well you're not alone. Trying to understand that weird configuration of two seperate buildings is one hot mess. As much as the Second Exhibition Hall (第二展示場) is not too complicated to understand despite its two floors construction, the First Exhibition Hall (第一展示場) is kind of a nightmare to understand. They don't actually tell you this on most floor maps you'll receive/see online, but the first hall (building) actually HAS TWO FLOORS. **The first floor is actually generally unnocupied, and you need to completely ignore it. The action is on the 2nd floor.** The two buildings are also connected, but noone (even the circle participations) can  navigate through the 2nd floors of each respective building. Not sure why, probably due to the possible high traffic/maintenance, but that's how it is. Therefore, if you're on the 2nd Building 2F, and wish to go to the 1st Building (2F), you will have to go all the way down to the initial entry/exit and out of the building, and walk all the way to the 1st building entrance.
-![Astro](https://fivda.s-ul.eu/zzgoZD5J)
+![Astro](images/blog02-02.png)
 So long as you understand that the left building is the first one, right one is 2nd, and it's all fresh out of the station, you should be able to understand what to do. I just learned this year that apparently, the "main" entrances are participants only, and the guest entrance is actually the long way around. Be careful. However, if you're a participant, you can take whichever entry you want. When you see the map, things become a bit clearer: The long way around has a long slope reaching out to the 2nd floor of the first building *directly*, whereas the front entrance (participants only) leads into the 1st floor. But DON'T GET DUPED.
-![Astro](https://fivda.s-ul.eu/1slG2Yrm)
+![Astro](images/blog02-03.png)
 I got lost for what felt like hours when I got through there and could not know where to go for the life of me. At the crossroad, turn left towards the big escalator. Once up, it'll be right in front of you.
-![Astro](https://fivda.s-ul.eu/xa9mY6Jn)
+![Astro](images/blog02-04.png)
 This is only something to worry about as a participant. Guests have to take the long way around the 1st building and take the slope up to the 2nd floor directly.
-![Astro](https://fivda.s-ul.eu/h1aiDIP3)
+![Astro](images/blog02-05.png)
 The picture above provides references on where the 1st and 2nd floors of the 2nd building are when you're in the guest front entrance of the 2nd building. Which is pretty straightforward, really.
 For reference, <u>[here are the M3-2025 Fall maps](https://fivda.s-ul.eu/rKISUDLk)</u> scanned that were provided to circle participants. It's much more in depth than what I've seen being available online. You may want to Google lens those to get a better grasp of it all. If my heart is in it I might do an english translated version one day.
 # Your Participant Package
 
-![Astro](https://fivda.s-ul.eu/dDGJ4CvI)
+![Astro](images/blog02-06.jpg)
 
 A few days (weeks?) before the event, you should normally receive an A4 sized package at the address you indicated for the registration. The content is as follows:
 - A 12 page magazine with a lot of very detailed instructions about the event organization. Obviously only in Japanese, and it does seem to have a lot of interesting information about managing your online space as well as guidelines for tables, the CD listening room… But as of right now I still cannot read and translate proper Japanese, and I think Yanis has more important things to deal with right now than translating a 12 page booklet. Maybe I will go back to this when I will be able to (one day, hopefully). I just suggest Google Lensing the booklet a bit to check if it has anything noteworthy of your attention that is not mentioned in this guide.
@@ -82,11 +82,11 @@ When it comes to payment, you may imagine that you should fix your products with
 # Table Preparation
 There is no hard rule for this - it’s your circle, your style, your way of doing things. The standard is really as simple as a table that displays products, their price, and that’s it. You just present it all as you wish. There is no real good or bad way to do it, it’s up to your tastes, and what you think you would like to see as a consumer. Before you actually go and prepare your table during your event prep, I would recommend trying to prepare the “ghost” layout of what you plan on showing around before the event so you can anticipate what you’ll show off, and with which items/tools and overall presentation.
 
-![Astro](https://fivda.s-ul.eu/ClGOGUUI)
+![Astro](images/blog02-07.jpg)
 
 Just calculate the rough size of your table (taking in account whether it’s a half or full table, of course). One half of a table is 90x60cm, and a full table should be 180x60cm. make sure to use your space strategically - yes, those are quite small dimensions. If you’re a small artist selling a few albums, it’s one thing, but if you’re like KodamaSounds and have a huge discography, you will need to do some strategic placement, or even sacrifice “flair” items in favor of practicality. I remember us trying to go too hard with the presentation, and as nice as our tiny half table looked, it was quite perilous to navigate through. I remember making some items fall over because I tend to move very hastily, so be careful if you’re clumsy like me - you don’t wanna waste your time constantly fixing your table’s presentation. I also recommend saving some space for you to write stuff down, but you can save the space by using a solid clipboard to write on your legs.
 
-![Astro](https://fivda.s-ul.eu/JwguV81P)
+![Astro](images/blog02-08.jpg)
 
 As you can see, there’s quite a lot going on here - it’s not the worst presentation, but we were extremely lucky to be on the edge of a row. We only had one half neighbour circle to deal with, and that makes navigation MUCH easier. Please remember that you need to be mindful of the people around you, and the sitting space REALLY is pretty small. I’m quite short (163cm) so it wasn’t too much of a problem, especially with us being on the edge of a row of tables, but if you’re big and/or tall and are unlucky with table placement, this might be a real physical ordeal. Be aware of that.
 

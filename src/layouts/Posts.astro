@@ -9,9 +9,9 @@ const formattedDate = date.toLocaleDateString('en-US', options);
 ---
 
 <Layout>
-	<Section style={"background-color: #4B3832"}>
-		<SectionContent class="prose max-w-none gap-0 prose-li:m-0 prose-li:marker:text-white prose-img:max-w-1/2">
-			<SectionProse class="font-bold">
+	<Section style={"background-color: #4B3832"} class="gap-8 flex flex-col p-4 px-2 md:px-24">
+		<SectionContent class="w-full! items-center prose max-w-none gap-0 prose-li:m-0 prose-li:marker:text-white prose-img:max-w-1/2">
+			<SectionProse class="font-bold w-full! max-w-10/12 md:max-w-8/12">
 				<h1>{frontmatter.title}</h1>
 				<h6>Published on {formattedDate}</h6>
 				{/*
@@ -20,7 +20,9 @@ const formattedDate = date.toLocaleDateString('en-US', options);
 					) : null
 				*/}
 			</SectionProse>
-			<slot />
+			<SectionProse class="font-bold w-full! max-w-10/12 md:max-w-8/12 [&_img]:w-full! [&_img]:h-auto! [&_img]:max-w-full">
+				<slot />
+			</SectionProse>
 		</SectionContent>
 	</Section>
 </Layout>
