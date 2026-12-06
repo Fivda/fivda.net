@@ -4,7 +4,7 @@
 		"Erithacus View" : {
 			"year" : "Since 2026",
 			"title": "Erithacus View",
-			"description": "My professional self-business! I will choose to go through this whenever doing specific comissioned or non-doujin work of all kinds - music production, booking, translation, advising...",
+			"description": "My professional self-business! I will choose to go through this whenever doing specific commissioned or non-doujin work of all kinds - music production, booking, translation, advising...",
 			"image": "/src/images/logo_robin_horizontal_transpa_monochrome_white.png",
 			"alt": "Erithacus View Logo (Temporary)"
 		},
@@ -62,7 +62,7 @@
 		"RB" : {
 			"year" : "2024",
 			"title": "A&R for Rolling Bassline Recordings",
-			"description": "Contact & management accross worldwide artists on a commercial Hard Techno / Psystyle label.",
+			"description": "Contact & management across worldwide artists on a commercial Hard Techno / Psystyle label.",
 			"image": "/src/images/rbl.png",
 			"alt": "Rolling Bassline logo"
 		},
@@ -76,7 +76,7 @@
 		"KodamaSoft" : {
 			"year" : "2019-2023",
 			"title": "140VGM / 140ABGM Co-Founder",
-			"description": "Administration of an account dedicated to posting cuts of VGM+Anime Music. Also hosted an user-requested radio program on Twitch, and interviewed various independant composers.",
+			"description": "Administration of an account dedicated to posting cuts of VGM+Anime Music. Also hosted an user-requested radio program on Twitch, and interviewed various independent composers.",
 			"image": "/src/images/140vgm.webp",
 			"alt": "140VGM Twitter Icon"
 		},
@@ -97,9 +97,9 @@
 		"Youtube" : {
 			"year" : "2017-2018",
 			"title": "Video-Game Critic",
-			"description": "Made Youtube critics & reviews of games of all kinds.",
+			"description": "Made YouTube critics & reviews of games of all kinds.",
 			"image": "/src/images/youtube.png",
-			"alt": "Youtube logo"
+			"alt": "YouTube logo"
 		},
 		"Lisa" : {
 			"year" : "2017",

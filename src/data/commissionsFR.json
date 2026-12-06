@@ -5,8 +5,8 @@
 	},
 	"paragraph2": {
 		"title": "Track Creation",
-		"body1": "Depending on the format, terms, conditions, and scope of your request, I am available for trackmaking commissions. For now, my rates are somewhat flexible, as I am still a producer in training. However, do note that I am quite busy, and cannot promise completion of any requested tracks, even after we’ve settled on a price beforehand and accepted your request. Due to this, I will request for payment/monetary compensation only after the track’s completion",
-		"body2": "We ask of anyone requesting me work to inform me of the following:",
+		"body1": "Depending on the format, terms, conditions, and scope of your request, I am available for trackmaking commissions. For now, my rates are somewhat flexible, as I am still a producer in training. After we’ve settled on a price beforehand, and that we mutually agree to the terms, I will request for payment/monetary compensation only after the track’s completion in case something doesn't go exactly right.",
+		"body2": "We ask anyone commissioning me to provide the following information:",
 		"body3": "All the way through, whether for paid work, free work, commercial or doujin, I want for both of us to settle on something appropriate for both the requesting party and myself. I am absolutely open for any kind of negotiation.",
 		"subtitles": {
 			"1": "Commercial Commissions",
@@ -49,7 +49,7 @@
 		"lists": {
 			"1": "I can take care of all communication with artists, based on your needs and intentions. All communications will be forwarded to you by your preferred method of communication. You will of course be able to get in contact with them if necessary.",
 			"2": "Name artists you wish to see, and we will take care of contacting and involving them in the project.",
-			"3": "If you aren’t sure or inspired of any (more) artists to contact, we can suggest/add as many songs by other guests of our choice. I will seek and search for artists based on your concept to get the best possible match, or the most interesting output. You will be free to accept and refuse any suggestion, and negotiate any external commission fees at your own wish.",
+			"3": "If you don't have any other artists in mind, we can suggest/add as many songs by other guests of our choice. I will seek and search for artists based on your concept to get the best possible match, or the most interesting output. You will be free to accept and refuse any suggestion, and negotiate any external commission fees at your own wish.",
 			"4": "For soundtrack releases, we will make adjustments to the album versions of the game’s songs with proper loops/endings depending on the length of the songs. If any wishes/requirements are needed, please feel free to request them to us.",
 			"5": "All payments regarding external artists will need to be out of your own budget, and is not to be merged with my direct pay/commission price.",
 			"6": "The payment can be made in the form of a monthly salary depending on the project’s ongoing nature, or can be a one time lump payment.",
@@ -73,7 +73,7 @@
 	},
 
 	"paragraph4": {
-		"title": "Booking / Rigs (DJ)",
+		"title": "DJ Booking",
 		"body": "I am also available for Disc Jockey gigs. Like for trackmaking, I am a hobbyist / enthusiast, and am still early in my career. Depending on the event’s scope and its budget, my price range may vary greatly - I highly recommend you to directly contact me to elaborate a feasible plan for both of us.",
 		"lists": {
 			"1": "Erithacus View is located in France / Europe. Therefore, I shall limit my outreach to the following countries, as well as due to environmental familiarity:",

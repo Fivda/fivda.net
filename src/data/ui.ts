@@ -16,9 +16,9 @@ export const ui = {
     'nav.portfolio': "Portfolio",
 
     'index.title': `Welcome to Fivda's Erithacus View`,
-    'index.desc1': `Hello! I'm Robin, also known as Fivda or DJ ROUGE-GORGE! This is my own personal website, which I hope will serve all kinds of purposes. Notably, writing personal blogposts, showcasing my portfolio, what I've worked / I'm working on, information about business inquiries, and publishing all kinds of works like translation patches. You can learn more about me `,
+    'index.desc1': `Hello! I'm Robin, also known as Fivda or DJ ROUGE-GORGE! This is my own personal website, which I hope will serve all kinds of purposes. Notably, writing personal blogposts, showcasing my portfolio, what I've worked on and what I'm currently working on, information about business inquiries, and publishing all kinds of works like translation patches. You can learn more about me `,
     'index.desc2': 'here',
-    'index.desc3': ' and navigate throught the other pages to know more about my works and contact me.',
+    'index.desc3': ' and navigate through the other pages to know more about my works and contact me.',
     'index.desc4': 'Here, you can access ',
     'index.desc5': 'my different blog posts',
     'index.progress': 'The website is in progress, and more pages will be added in the future.',
