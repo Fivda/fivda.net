@@ -37,6 +37,8 @@ function useTranslations() {
   }
 }
 
+const lisaPainful = '/' + Astro.currentLocale + '/translations/lisa'
+
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
@@ -48,27 +50,23 @@ function useTranslations() {
 		<SectionContent class="text-justify">
 			<SectionProse>
 				<ul class="list-none!">
-					{Array.from({length: 5}, (_, i) => i + 1).map(i => (
-						<li key={i}>{translations.description[i]}</li>
-					))}
+					<li>Si vous êtes ici, c’est que vous avez déjà du finir LISA : The Painful !</li>
+					<li>Lisa : The Joyful est une extension qui se situe juste après la fin de The Painful, et bien évidemment, contient des spoilers massifs sur The Painful, il est donc indispensable de l’avoir fini avant.</li>
+					<li>Si ce n’est pas fait, cliquez <span class="underline"><a href={lisaPainful}>ici</a></span> pour aller sur la page de The Painful.</li>
 				</ul>
 			</SectionProse>
-			<YouTube id="https://www.youtube.com/watch?v=1M9I34DQ2yM"/>
 		</SectionContent>
 	</Section>
 	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col items-center justify-center p-4 md:px-24">
 		<SectionContent>
 			<SectionProse>
-				<a href="http://store.steampowered.com/app/335670/LISA/?l=french">
+				<a href="http://store.steampowered.com/app/335670/LISA/?l=french" class="justify-center flex">
 					<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={steamBtn} />
 				</a>
-				<Accordion className="max-w-lg rounded-lg border gap-8">
-					<AccordionItem value="item-2" className="border-b px-4 last:border-b-0">
-						<AccordionTrigger class="text-2xl">Téléchargement et guide d'installation (Lisa: The Joyful)</AccordionTrigger>
-						<AccordionContent>
+						<h1 class="text-2xl">Téléchargement et guide d'installation (Lisa: The Joyful)</h1>
 							<div class="flex justify-center items-center flex-col w-full h-auto">
 								<a href="/downloads/Joyful.zip" download="Lisa The Joyful 1.4.zip">
-									<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={lisaJoyBtn} />
+									<ImageAstroComponent class="w-fit h-auto rounded-2xl" src={lisaJoyBtn} />
 								</a>
 								<h2 class="text-xl">Pour PC :</h2>
 								<ol class="list-decimal list-inside text-lg gap-2">
@@ -96,17 +94,6 @@ function useTranslations() {
 									<li>Amusez-vous bien !</li>
 								</ol>
 							</div>
-						</AccordionContent>
-					</AccordionItem>
-				</Accordion>
-			</SectionProse>
-		</SectionContent>
-	</Section>
-	<Section style={"background-color: #A27F50"} class="text-justify gap-8 flex flex-col items-center justify-center p-4 md:px-24">
-		<SectionContent>
-			<SectionProse>
-				<p class="font-bold">Merci à tous pour avoir suivi la traduction de LISA : The Joyful !</p>
-				<p>Il y a un an, créer une traduction de LISA n’était pour moi qu’un petit rêve passager. Puis les mois passèrent, et toujours pas un seul projet de traduction français à l’horizon. C’est à ce moment que je me décidai enfin à m’y mettre. Ce n’était pas très facile au début, mais plus j’avançais dans le projet, plus je me rendais compte que ce n’était pas qu’une utopie. Il ne s’agit pour moi pas que d’une simple satisfaction personnelle, c’est un moment sacrément important de ma vie. Ce projet m’a permis d’acquérir une plus grande confiance en moi et ma capacité à terminer quelque chose qui me tient réellement à cœur : Créer quelque chose que les autres pourront apprécier grâce à mes efforts. Il n’y a rien de plus satisfaisant que de savoir que j’ai pu contribuer à cette excellente et unique oeuvre qu’est LISA. Merci à Austin Jorgensen, et tout ceux qui m’ont aidé à rendre ce projet possible.</p>
 			</SectionProse>
 		</SectionContent>
 	</Section>
