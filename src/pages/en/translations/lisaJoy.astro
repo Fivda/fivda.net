@@ -60,16 +60,13 @@ const lisaPainful = '/' + Astro.currentLocale + '/translations/lisa'
 	<Section style={"background-color: #A27F50"} class="gap-8 flex flex-col items-center justify-center p-4 md:px-24">
 		<SectionContent>
 			<SectionProse>
-				<a href="http://store.steampowered.com/app/335670/LISA/?l=french">
+				<a href="http://store.steampowered.com/app/335670/LISA/?l=french" class="justify-center flex">
 					<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={steamBtn} />
 				</a>
-				<Accordion className="max-w-lg rounded-lg border gap-8">
-					<AccordionItem value="item-2" className="border-b px-4 last:border-b-0">
-						<AccordionTrigger class="text-2xl">Téléchargement et guide d'installation (Lisa: The Joyful)</AccordionTrigger>
-						<AccordionContent>
+						<h1 class="text-2xl">Téléchargement et guide d'installation (Lisa: The Joyful)</h1>
 							<div class="flex justify-center items-center flex-col w-full h-auto">
 								<a href="/downloads/Joyful.zip" download="Lisa The Joyful 1.4.zip">
-									<ImageAstroComponent class="w-auto h-auto rounded-2xl" src={lisaJoyBtn} />
+									<ImageAstroComponent class="w-fit h-auto rounded-2xl" src={lisaJoyBtn} />
 								</a>
 								<h2 class="text-xl">Pour PC :</h2>
 								<ol class="list-decimal list-inside text-lg gap-2">
@@ -97,9 +94,6 @@ const lisaPainful = '/' + Astro.currentLocale + '/translations/lisa'
 									<li>Amusez-vous bien !</li>
 								</ol>
 							</div>
-						</AccordionContent>
-					</AccordionItem>
-				</Accordion>
 			</SectionProse>
 		</SectionContent>
 	</Section>
